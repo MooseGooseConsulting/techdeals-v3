@@ -1,0 +1,3 @@
+# Fleet release-age soak (MooseGooseConsulting/renovate-config ADR 0001): resolve only
+# releases at least 4 days old (5760 minutes).
+minimumReleaseAge: 5760

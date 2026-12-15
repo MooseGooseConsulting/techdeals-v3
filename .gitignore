@@ -16,3 +16,10 @@ Thumbs.db
 Desktop.ini
 *.swp
 *~
+
+# Dependencies.
+node_modules/
+
+# Captured listings and model runs stay local: this repository is public.
+captures/
+runs/
